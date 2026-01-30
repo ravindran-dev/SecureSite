@@ -1,0 +1,26 @@
+{
+  "predictions": {
+    "person_count": 7,
+    "helmet_count": 6,
+    "vest_count": 2,
+    "helmet_present": true,
+    "vest_present": true,
+    "zone_violation": false,
+    "ppe_compliance_ratio": 0.57
+  },
+  "ground_truth": {
+    "expected_workers": 7,
+    "expected_helmets_per_worker": 1,
+    "expected_vests_per_worker": 1,
+    "zone_violation": false
+  },
+  "expected_helmets": 7,
+  "expected_vests": 7,
+  "helmet_detection_rate": 0.857,
+  "vest_detection_rate": 0.286,
+  "accuracy": 0.785,
+  "precision": 0.571,
+  "recall": 0.571,
+  "ppe_compliant": false,
+  "zone_safe": true
+}
